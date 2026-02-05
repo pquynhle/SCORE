@@ -13,7 +13,7 @@ This repository contains the implementation for detecting and mitigating spuriou
 
 ### Requirements
 
-- Python 3.7+
+- Python 3.11+
 - PyTorch
 
 ## Usage
