@@ -1,5 +1,5 @@
 batch_size: 64
-ckpt_path: './models/baseline_models/wb_resnet50_sgd_lr0.001_best.pt'
+ckpt_path: './baseline_models/wb_resnet50_baseline.pt'
 data_path: ./data/waterbird
 dataset_name: wb
 device: cuda
