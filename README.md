@@ -1,4 +1,4 @@
-# Positive Regularization
+# SCORE - Spurious COntribution REgularization
 
 Official code for the paper "Shortcut Mitigation via Spurious-Positive Samples".
 
