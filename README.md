@@ -1,6 +1,6 @@
 # SCORE - Spurious COntribution REgularization
 
-Official code for the paper "Shortcut Mitigation via Spurious-Positive Samples".
+Supplementary Material for the paper "Shortcut Mitigation via Spurious-Positive Samples" - ECCV2026 submission
 
 ## Overview
 
@@ -53,9 +53,9 @@ python models/main.py \
 ## Datasets
 TODO:
 
-We evaluate method on following datasets:
+We evaluate the method on the following datasets:
 - **ISIC**: Skin lesion classification
-- **WB** (WaterBirds): Waterbird classification with background spurious correlations
+- **WB**: Waterbird classification with background spurious correlations
 - **Knee**: Knee X-ray classification
 - **CelebA**: CelebA attribute classification (TODO)
 
