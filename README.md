@@ -51,7 +51,6 @@ python models/main.py \
 ```
 
 ## Datasets
-TODO:
 
 We evaluate the method on the following datasets:
 - **ISIC**: Skin lesion classification
@@ -64,3 +63,9 @@ We evaluate the method on the following datasets:
 ## License
 
 See LICENSE file for details.
+
+
+## TODO
+- Expand to ViT: cleaning
+- ChestXray dataset: detection (roughly done) and mitigation - need to adapt data loading pipeline
+- 
