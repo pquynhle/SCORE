@@ -56,7 +56,7 @@ We evaluate the method on the following datasets:
 - **ISIC**: Skin lesion classification
 - **WB**: Waterbird classification with background spurious correlations
 - **Knee**: Knee X-ray classification
-- **CelebA**: CelebA attribute classification (TODO)
+- **CelebA**: CelebA attribute classification
 
 
 
@@ -64,8 +64,3 @@ We evaluate the method on the following datasets:
 
 See LICENSE file for details.
 
-
-## TODO
-- Expand to ViT: cleaning
-- ChestXray dataset: detection (roughly done) and mitigation - need to adapt data loading pipeline
-- 
