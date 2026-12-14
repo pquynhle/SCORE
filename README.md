@@ -60,7 +60,13 @@ We evaluate the method on the following datasets:
 
 
 
-## License
+## Citation
 
-See LICENSE file for details.
-
+```bash
+@article{le2026shortcut,
+  title={Shortcut Mitigation via Spurious-Positive Samples},
+  author={Le, Phuong Quynh and Schl{\"o}tterer, J{\"o}rg and Sadiya, Sari and Roig, Gemma and Seifert, Christin},
+  journal={arXiv preprint arXiv:2605.13340},
+  year={2026}
+}
+```
