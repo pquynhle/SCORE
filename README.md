@@ -1,6 +1,6 @@
 # SCORE - Spurious COntribution REgularization
 
-Supplementary Material for the paper "Shortcut Mitigation via Spurious-Positive Samples" - ECCV2026 submission
+Supplementary Material for the paper "Shortcut Mitigation via Spurious-Positive Samples" - AAAI2027 Main Technical Track
 
 ## Overview
 
